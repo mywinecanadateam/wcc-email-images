@@ -1011,10 +1011,7 @@
   }
  ],
  "bottle_scale_in_packs": {
-  "2025-riesling-icewine": "0.78 (375 mL)",
-  "2024-vidal-icewine": "0.78 (375 mL)",
-  "2022-whistler-sauvignon-blanc-icewine": "0.65 (200 mL)",
-  "2023-oport": "0.82 (500 mL)"
+  "all": "1.0 — every bottle the same height, including 375/200/500 mL (Adriana, 2026-12-01); state the size in text"
  },
  "missing": [
   {
