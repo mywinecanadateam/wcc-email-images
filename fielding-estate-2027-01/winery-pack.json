@@ -820,25 +820,169 @@
    "key": "rock-pile-pinot-noir-2024",
    "vintage": "2024",
    "name": "Rock Pile Pinot Noir",
-   "mwc": "unresolved"
+   "mwc": "unresolved",
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "medium",
+    "sweetness_gl": 0.5,
+    "abv": 12.6,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Mushroom and thyme crostini",
+     "why": "Earthy and savoury, like the wine."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Gruyère cubes",
+     "why": "A nutty cheese that suits a savoury Pinot."
+    },
+    {
+     "kind": "meat",
+     "dish": "Roast turkey with sage",
+     "why": "Tony's turkey: a lighter meat for a medium-bodied red."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Roasted beet and lentil salad",
+     "why": "Earthy and gentle; the acidity keeps up."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Toasted hazelnuts",
+     "why": "A savoury finish; a sweet dessert would make this dry red taste thin."
+    }
+   ]
   },
   {
    "key": "brut-nv",
    "vintage": "NV",
    "name": "Traditional Method Sparkling Brut",
-   "mwc": "unresolved"
+   "mwc": "unresolved",
+   "profile": {
+    "body": "light",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 4.5,
+    "abv": 12.0,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Fresh oysters with lemon",
+     "why": "Tony's oysters: bubbles and acidity."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Brie with crackers",
+     "why": "Creamy and mild, refreshed by the bubbles."
+    },
+    {
+     "kind": "meat",
+     "dish": "Seared scallops with parsley",
+     "why": "A light shellfish for a crisp, dry sparkling."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Roasted asparagus with lemon zest",
+     "why": "A light vegetable that matches the lemon note."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted Marcona almonds",
+     "why": "A savoury finish; a sweet dessert would make a brut taste sharp."
+    }
+   ]
   },
   {
    "key": "estate-chardonnay-2025",
    "vintage": "2025",
    "name": "Estate Bottled Chardonnay",
-   "mwc": "unresolved"
+   "mwc": "unresolved",
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 0.5,
+    "abv": 12.8,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Crab salad on cucumber rounds",
+     "why": "Tony's crab: sweet shellfish for a Burgundian white."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Brie on a baguette",
+     "why": "Creamy cheese for an oaked white; the acidity refreshes."
+    },
+    {
+     "kind": "meat",
+     "dish": "Roast chicken with herbs",
+     "why": "Tony's chicken: a classic with Chardonnay."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Roasted cauliflower with lemon",
+     "why": "Nutty and rich; the lemon meets the acidity."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Roasted salted almonds",
+     "why": "A savoury finish; a sweet dessert would make this dry white taste thin."
+    }
+   ]
   },
   {
    "key": "sauvignon-blanc-2025",
    "vintage": "2025",
    "name": "Sauvignon Blanc",
-   "mwc": "unresolved"
+   "mwc": "unresolved",
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 1,
+    "abv": 12.0,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Fresh oysters with mignonette",
+     "why": "Shellfish and zesty acidity."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Fresh goat cheese",
+     "why": "Tony's goat cheese: tangy and creamy, cut by the acidity."
+    },
+    {
+     "kind": "meat",
+     "dish": "Steamed mussels with white wine and herbs",
+     "why": "Tony's shellfish, in a light herby broth."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Green salad with herb vinaigrette",
+     "why": "The wine's acidity keeps up with the dressing."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted pistachios",
+     "why": "A savoury finish; a sweet dessert would make this dry white taste thin."
+    }
+   ]
   }
  ],
  "page_slots": [
