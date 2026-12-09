@@ -560,7 +560,7 @@
    "page_expert": "Tony Aspler",
    "awards": [],
    "page_note": {
-    "style": "New release, a small lot of under 300 cases: two hand-picked blocks, cold soaked, aged six months in neutral oak. Light, similar to Pinot Noir in style.",
+    "style": "New release, a small lot of under 300 cases: two hand-picked blocks, cold soaked, aged four months in neutral oak. The winery calls it a light red, similar to Pinot Noir in style.",
     "score_line": "89 points",
     "appearance": "Ruby with a violet tint.",
     "nose": "Cherry with a pepper note.",
@@ -635,7 +635,7 @@
     "palate": "Light-bodied, dry; red apple, pomegranate and rhubarb; well balanced and long.",
     "serving": "6 to 8 °C",
     "window": "Drink now through 2027",
-    "extra": "Named Fielding's Platinum medal winner at the 2026 Nationals.",
+    "extra": "One of the two Platinum medals awarded at the 2026 National Wine Awards of Canada.",
     "expert": "Tony Aspler"
    },
    "profile": {
@@ -854,7 +854,34 @@
   "rose-2025"
  ],
  "mwc_catalogue_url": "",
- "gaps": [],
+ "gaps": [
+  "No MWC link per wine: Fielding is not verifiably listed on My Wine Canada (site returns 403 to fetch, search finds nothing). The team chose to publish without per-wine links on 2026-12-09.",
+  "Lot 17 Riesling: Tony writes crisply dry; the winery spec sheet gives 19 g/L residual sugar. Tony's words kept.",
+  "Spec-sheet values replace the compiled notes doc for Rose 2025 (78/22, not 60/40), Sparkling Rose (69/31, 6.5 g/L), Cabernet-Syrah (58/39/3, 14.1%) and Pinot Grigio (12.4%, <2 g/L): to confirm with the team.",
+  "Serving temperatures, and drinking windows for Leah's wines (taken from Tony's notes on the same wine), are sommelier drafts."
+ ],
+ "page_sync": {
+  "synced_on": "2026-12-09",
+  "shopify_gid": "gid://shopify/Metaobject/680368865525",
+  "handle": "fielding-estate-2027",
+  "status": "DRAFT",
+  "lineup_modified": "2026-12-07T18:13:00Z",
+  "notes_doc_modified": "2026-12-07T19:31:27Z",
+  "slots": [
+   "estate-pinot-grigio-2024",
+   "red-conception-2023",
+   "cabernet-franc-2024",
+   "cabernet-syrah-2023",
+   "estate-riesling-2023",
+   "rock-pile-winemakers-red-2024",
+   "syrah-lowrey-2023",
+   "gamay-2025",
+   "sparkling-rose-nv",
+   "lot-17-riesling-2025",
+   "rose-2025"
+  ],
+  "hero": "hero-building.jpg"
+ },
  "images": {
   "hero": "hero-building.jpg",
   "bottle_shots": "bottle-shots/"
