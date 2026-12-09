@@ -1,0 +1,200 @@
+{
+ "site": "fieldingwines.com product pages (800x878 px photos, enlarged 2x) and Fielding spec-sheet photos",
+ "platform": "woocommerce",
+ "images": [
+  {
+   "product": "2024-estate-pinot-grigio",
+   "file": "2024-estate-pinot-grigio.png",
+   "lineup_key": "estate-pinot-grigio-2024",
+   "platform": "website",
+   "source": "fieldingwines.com product page (2024 Estate Bottled Pinot Grigio, sold out)",
+   "label_checked": true,
+   "label_vintage_read": "2024",
+   "sha256": "314744243cfd6169122940ce7fb5952e65b8053ebe4dc843aa3c0fd596802079",
+   "pixels": [
+    270,
+    1126
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2023-red-conception",
+   "file": "2023-red-conception.png",
+   "lineup_key": "red-conception-2023",
+   "platform": "website",
+   "source": "fieldingwines.com product page",
+   "label_checked": true,
+   "label_vintage_read": "2023",
+   "sha256": "a80b69f0c91ff5deb037a8d42876a730be238fbfc6354e50e194de4e7ca79aaa",
+   "pixels": [
+    350,
+    1440
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2024-cabernet-franc",
+   "file": "2024-cabernet-franc.png",
+   "lineup_key": "cabernet-franc-2024",
+   "platform": "website",
+   "source": "Fielding spec sheet photo, Drive 'Fielding spec sheets', label year edited 2023 to 2024 earlier (see README)",
+   "label_checked": true,
+   "label_vintage_read": "2024",
+   "sha256": "5826f3eb707dd0feeb0668d05a80ffee721088cf78d5147831aa5b19d85c828c",
+   "pixels": [
+    501,
+    2062
+   ],
+   "in_lineup": true,
+   "drive_file_id": "1dg19UYnWDUKVzxMbBGDJ9qPYskZsBxF8"
+  },
+  {
+   "product": "2023-cabernet-syrah",
+   "file": "2023-cabernet-syrah.png",
+   "lineup_key": "cabernet-syrah-2023",
+   "platform": "website",
+   "source": "fieldingwines.com product page",
+   "label_checked": true,
+   "label_vintage_read": "2023",
+   "sha256": "d579f001625208b7b2e1b8e2a3af5a0219f8fa3f12acf54f582b0ca4563e7e18",
+   "pixels": [
+    386,
+    1486
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2023-estate-riesling",
+   "file": "2023-estate-riesling.png",
+   "lineup_key": "estate-riesling-2023",
+   "platform": "website",
+   "source": "fieldingwines.com product page (2023 Estate Bottled Riesling, sold out)",
+   "label_checked": true,
+   "label_vintage_read": "2023",
+   "sha256": "f1403d152015bb9c7aae6a755ce5ab2d45109d0554cdce60808c6575bcc7ecb8",
+   "pixels": [
+    330,
+    1484
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2024-winemakers-red",
+   "file": "2024-winemakers-red.png",
+   "lineup_key": "rock-pile-winemakers-red-2024",
+   "platform": "website",
+   "source": "Fielding spec sheet photo, label year edited 2023 to 2024 earlier (see README)",
+   "label_checked": true,
+   "label_vintage_read": "2024",
+   "sha256": "9915eb6d52a5e2785b24912cc3484231a6f22ac2acb6736c2ef1003944ebdd77",
+   "pixels": [
+    403,
+    1573
+   ],
+   "in_lineup": true,
+   "drive_file_id": "18zNP7WsBeTpYdXlOXksdLiWZ_c8AxgEb"
+  },
+  {
+   "product": "2023-syrah",
+   "file": "2023-syrah.png",
+   "lineup_key": "syrah-lowrey-2023",
+   "platform": "website",
+   "source": "fieldingwines.com product page",
+   "label_checked": true,
+   "label_vintage_read": "2023",
+   "sha256": "7a23305ebb42491256f6bdf4476f06e812325c46582abd9c5c835ebe9b81fcdd",
+   "pixels": [
+    398,
+    1404
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2025-gamay",
+   "file": "2025-gamay.png",
+   "lineup_key": "gamay-2025",
+   "platform": "website",
+   "source": "fieldingwines.com product page",
+   "label_checked": true,
+   "label_vintage_read": "2025",
+   "sha256": "88e5dd88998bc85741475f55e6133e8ed13268ae4a3338a92a04adce3a1ab745",
+   "pixels": [
+    292,
+    1122
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "nv-sparkling-rose",
+   "file": "nv-sparkling-rose.png",
+   "lineup_key": "sparkling-rose-nv",
+   "platform": "website",
+   "source": "fieldingwines.com product page",
+   "label_checked": true,
+   "label_vintage_read": "NV (no year on the label)",
+   "sha256": "b4985d396f3f2db8d26ed8ea30a9d89e57ed9404d28364a40c592c933cc94b93",
+   "pixels": [
+    386,
+    1500
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2025-lot-17-riesling",
+   "file": "2025-lot-17-riesling.png",
+   "lineup_key": "lot-17-riesling-2025",
+   "platform": "website",
+   "source": "fieldingwines.com 2019 Lot 17 page; label year EDITED 2019 to 2025 on 2026-12-09 (team decision)",
+   "label_checked": true,
+   "label_vintage_read": "2025",
+   "sha256": "0d11e704933015fb7c93fa41845303a8ad854fb1891ebb7b610f6dcfa575e730",
+   "pixels": [
+    248,
+    1130
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2025-rose",
+   "file": "2025-rose.png",
+   "lineup_key": "rose-2025",
+   "platform": "website",
+   "source": "fieldingwines.com product page",
+   "label_checked": true,
+   "label_vintage_read": "2025",
+   "sha256": "4180f955858d0c90a2c43c35eee76b7909ff513170ce426dff100955eda52c1c",
+   "pixels": [
+    366,
+    1528
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2023-pinot-noir",
+   "file": "2023-pinot-noir.png",
+   "lineup_key": "pinot-noir-lowrey-2023",
+   "platform": "website",
+   "source": "fieldingwines.com 2023 Pinot Noir page (label read 2022); year EDITED 2022 to 2023 on 2026-12-09 (team decision)",
+   "label_checked": true,
+   "label_vintage_read": "2023",
+   "sha256": "7a349e96519b160265b913c3fc28d06ac937a2c100324beb7026cddb2e853b80",
+   "pixels": [
+    426,
+    1484
+   ],
+   "in_lineup": true
+  }
+ ],
+ "missing": [
+  "2024 Rock Pile Pinot Noir",
+  "NV Traditional Method Sparkling Brut",
+  "Estate Bottled Chardonnay",
+  "2025 Sauvignon Blanc: no cutouts yet (no page slot); website photos exist, SB is a retouched 2019 photo"
+ ],
+ "cutouts": {
+  "reviewed": true,
+  "reviewed_on": "2026-12-09",
+  "how": "Each cutout composited on grey and the label vintage read by eye; prepare_cutouts.py passes 11 of 12 (2025 Rose is flagged for its real white capsule)."
+ },
+ "lineup": "lineup.json in brain repo .claude/references/wcc/wineries/2027-01-fielding-estate/"
+}

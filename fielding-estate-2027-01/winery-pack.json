@@ -1,0 +1,862 @@
+{
+ "winery": "Fielding Estate Winery",
+ "slug": "fielding-estate",
+ "month": {
+  "name": "Fielding Estate",
+  "display": "January 2027",
+  "region_label": "Beamsville Bench, Niagara, ON",
+  "page_url": "https://wineclub.ca/pages/subscription/fielding-estate-2027",
+  "hero": "hero-building.jpg"
+ },
+ "province": "ON",
+ "lineup_source": {
+  "drive_file_id": "1Y86YSO1jqxfc505zumCOY9n-Qss5msNz",
+  "title": "3.Winerylineup_FieldingEstate",
+  "tab": "1. Lineup (Members)",
+  "modified": "2026-12-07T18:13:00.179Z",
+  "checked_on": "2026-12-09"
+ },
+ "lineup_size": 16,
+ "packs": {
+  "2-bottle-mixed": [
+   "estate-pinot-grigio-2024",
+   "cabernet-syrah-2023"
+  ],
+  "2-bottle-white": [
+   "estate-pinot-grigio-2024",
+   "lot-17-riesling-2025"
+  ],
+  "2-bottle-red": [
+   "pinot-noir-lowrey-2023",
+   "red-conception-2023"
+  ],
+  "2-bottle-rose-sparkling": [
+   "sparkling-rose-nv",
+   "brut-nv"
+  ],
+  "3-bottle-mixed": [
+   "estate-riesling-2023",
+   "rock-pile-winemakers-red-2024",
+   "cabernet-franc-2024"
+  ],
+  "3-bottle-white": [
+   "lot-17-riesling-2025",
+   "estate-pinot-grigio-2024",
+   "estate-chardonnay-2025"
+  ],
+  "3-bottle-red": [
+   "red-conception-2023",
+   "rock-pile-winemakers-red-2024",
+   "gamay-2025"
+  ],
+  "6-bottle-mixed": [
+   "estate-riesling-2023",
+   "estate-pinot-grigio-2024",
+   "rose-2025",
+   "cabernet-franc-2024",
+   "red-conception-2023",
+   "syrah-lowrey-2023"
+  ],
+  "6-bottle-red": [
+   "cabernet-franc-2024",
+   "gamay-2025",
+   "rock-pile-pinot-noir-2024",
+   "red-conception-2023",
+   "syrah-lowrey-2023",
+   "cabernet-syrah-2023"
+  ],
+  "12-bottle-mixed": [
+   "rose-2025",
+   "cabernet-franc-2024",
+   "rock-pile-winemakers-red-2024",
+   "rock-pile-pinot-noir-2024",
+   "red-conception-2023",
+   "syrah-lowrey-2023",
+   "cabernet-syrah-2023",
+   "estate-pinot-grigio-2024",
+   "estate-riesling-2023",
+   "brut-nv",
+   "estate-chardonnay-2025",
+   "sauvignon-blanc-2025"
+  ]
+ },
+ "wines": [
+  {
+   "key": "estate-pinot-grigio-2024",
+   "vintage": "2024",
+   "name": "Estate Bottled Pinot Grigio",
+   "specs": {
+    "gi": "VQA Lincoln Lakeshore",
+    "varietal": "100% Pinot Grigio",
+    "vineyard": "Estate Vineyard",
+    "abv": "12.4%",
+    "rs": "<2 g/L"
+   },
+   "score": 89,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [],
+   "page_note": {
+    "style": "Rich yet fresh: part of the fruit fermented in older French oak, part in stainless steel, then aged three months on its lees.",
+    "score_line": "89 points",
+    "appearance": "Pale straw.",
+    "nose": "Green peach and citrus.",
+    "palate": "Medium-bodied, dry; quince and apple with lively acidity and good length.",
+    "serving": "8 to 10 °C",
+    "window": "Drink now",
+    "extra": "Two plots from the same Lincoln Lakeshore vineyard: the oldest vines were partly fermented in older French oak, the younger vines in stainless steel, then blended.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 2,
+    "abv": 12.4,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Shrimp cocktail with lemon wedges",
+     "why": "Citrus and bright acidity match the wine's own lemon zest and grapefruit."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Fresh mozzarella with olive oil and cracked pepper",
+     "why": "A mild, milky cheese lets the wine's quince and apple show."
+    },
+    {
+     "kind": "meat",
+     "dish": "Grilled calamari with parsley",
+     "why": "The winery's own pick: light seafood suits a medium-bodied dry white."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Spring greens with a citrus vinaigrette",
+     "why": "The winery's pairing: acidity in the dressing is met by the wine's bright acidity."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted Marcona almonds",
+     "why": "A savoury finish; a sweet dessert would make this dry wine taste thin and sharp."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2024-estate-pinot-grigio.png"
+  },
+  {
+   "key": "red-conception-2023",
+   "vintage": "2023",
+   "name": "Red Conception",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "39% Syrah, 23% Merlot, 16% Cabernet Franc, 11% Blaufränkisch, 11% Malbec",
+    "vineyard": "Estate",
+    "abv": "13.3%",
+    "rs": "0.5 g/L"
+   },
+   "score": 93,
+   "score_by": "Leah Spooner",
+   "page_expert": "Leah Spooner",
+   "awards": [
+    "Gold Medal, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "A blend built for approachability: each variety vinified separately, aged just under a year in seasoned and new French oak, then blended barrel by barrel.",
+    "score_line": "93 points",
+    "appearance": "Ruby.",
+    "nose": "Wonderful nose! Alive and fresh with blackberry, bacon, hints of eucalyptus. Rainfall.",
+    "palate": "This is an intensely flavoured palate with red cherry, raspberries, red plum and black pepper. Zippy and almost tangy. Medium-bodied, with ripe, velvety tannins. Lots of character in this wine - dark and red fruit with a long, spicy finish.",
+    "serving": "16 to 18 °C",
+    "window": "Enjoy now; Tony Aspler's note on the same wine says it also rewards 1 to 2 years in the cellar",
+    "extra": "An interesting blend of 39% Syrah, 23% Merlot, 16% Cabernet Franc, 11% Blaufränkisch and 11% Malbec.",
+    "expert": "Leah Spooner"
+   },
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "medium",
+    "sweetness_gl": 0.5,
+    "abv": 13.3,
+    "intensity": "high",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Charcuterie board with salami and cornichons",
+     "why": "Leah's pick: salty cured meats soften the wine's ripe tannins."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Aged Gouda",
+     "why": "A firm, aged cheese suits the wine's weight (Tony's hard cheeses)."
+    },
+    {
+     "kind": "meat",
+     "dish": "BBQ pork ribs",
+     "why": "The winery's own pairing: smoke and fat meet a fruit-forward red."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Grilled zucchini with olive oil and herbs",
+     "why": "Leah's pick: a light, savoury vegetable that lets the fruit lead."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Toasted walnuts with shaved aged Parmigiano",
+     "why": "A savoury finish; chocolate or cake would make this dry red taste bitter and thin."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2023-red-conception.png"
+  },
+  {
+   "key": "cabernet-franc-2024",
+   "vintage": "2024",
+   "name": "Cabernet Franc",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "100% Cabernet Franc",
+    "abv": "13.9%",
+    "rs": "0.5 g/L"
+   },
+   "score": 90,
+   "score_by": "Leah Spooner and Tony Aspler (tie)",
+   "page_expert": "Leah Spooner",
+   "awards": [
+    "Silver Medal, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "Late-harvested fruit from three Niagara vineyards, 12 months in French oak, bottled without fining or filtration.",
+    "score_line": "90 points",
+    "appearance": "Purple/red",
+    "nose": "Love Niagara CF aromas! Purple licorice, violets, red cherry and nutmeg.",
+    "palate": "Rich blackberry and baked blueberry edged with dried fig and sweet baking spice notes. A juicy acidity really energizes this palate, bringing everything into perfect harmony. Ripe tannins. Excellent length.",
+    "serving": "16 to 18 °C",
+    "window": "Enjoy now; Tony Aspler's note on the same wine says to hold 1 to 2 years",
+    "extra": "Juicy and easy-drinking!",
+    "expert": "Leah Spooner"
+   },
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "medium",
+    "sweetness_gl": 0.5,
+    "abv": 13.9,
+    "intensity": "high",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Mushroom and thyme crostini",
+     "why": "Earthy and savoury: thyme echoes the wine's savoury notes (the winery lists mushroom dishes)."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Aged cheddar",
+     "why": "The winery's pick: a firm cheese for a medium-bodied red."
+    },
+    {
+     "kind": "meat",
+     "dish": "Herb-crusted lamb chops",
+     "why": "Tony's lamb chops, with the herbs the winery likes: the wine's black licorice and thyme notes meet them."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Grilled eggplant with tomato and basil",
+     "why": "Tony's pick, with tomato the winery suggests: the juicy acidity handles it."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Roasted chestnuts with sea salt",
+     "why": "A savoury finish; a sweet dessert would make this dry red taste bitter."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2024-cabernet-franc.png"
+  },
+  {
+   "key": "cabernet-syrah-2023",
+   "vintage": "2023",
+   "name": "Cabernet-Syrah",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "58% Cabernet Franc, 39% Syrah, 3% Cabernet Sauvignon",
+    "abv": "14.1%",
+    "rs": "0.5 g/L"
+   },
+   "score": 91,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [
+    "Double Gold and Lieutenant Governor's Award, 2026 Ontario Wine Awards",
+    "Gold Medal, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "The house blend: about 14 months in new and older French oak, the final blend chosen after blind tastings. Built to age, yet open in its youth.",
+    "score_line": "91 points",
+    "appearance": "Deep ruby.",
+    "nose": "Spicy, peppery blackberry, light floral note, oak spice.",
+    "palate": "Full-bodied, dry; well-extracted black fruit; firmly structured; evident tannins that don't compromise the lovely mouthfeel.",
+    "serving": "16 to 18 °C",
+    "window": "Open now or cellar 1 to 2 years",
+    "extra": "The winery recommends decanting.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "full",
+    "acidity": "medium",
+    "tannin": "high",
+    "sweetness_gl": 0.5,
+    "abv": 14.1,
+    "intensity": "high",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Warm olives with rosemary and olive oil",
+     "why": "Salty and herbal: it softens the firm tannins and echoes the wine's peppery note."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Aged white cheddar",
+     "why": "The winery's pick: salt and fat soften the firm tannins."
+    },
+    {
+     "kind": "meat",
+     "dish": "Herb-roasted pork loin with rosemary",
+     "why": "The winery's rosemary, on a fatty meat that steadies the wine's firm tannins."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Roasted root vegetables with thyme",
+     "why": "The winery's roasted vegetables: caramelised edges meet the wine's black fruit."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Roasted almonds with sea salt",
+     "why": "A savoury finish; a sweet dessert would make this tannic red taste harsh."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2023-cabernet-syrah.png"
+  },
+  {
+   "key": "estate-riesling-2023",
+   "vintage": "2023",
+   "name": "Estate Bottled Riesling",
+   "specs": {
+    "gi": "VQA Beamsville Bench",
+    "varietal": "100% Riesling",
+    "vineyard": "Estate Vineyard",
+    "abv": "10.2%",
+    "rs": "16.0 g/L"
+   },
+   "score": 93,
+   "score_by": "Leah Spooner",
+   "page_expert": "Leah Spooner",
+   "awards": [
+    "Gold Medal, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "Slightly off-dry and very well balanced: three separate Estate plantings on the Beamsville Bench, fermented cool in stainless steel and stopped at the desired balance.",
+    "score_line": "93 points",
+    "appearance": "Pale yellow-green",
+    "nose": "An abundance of florals, underpinned by kiwi, butter, green apple",
+    "palate": "A silky palate punctured with bursts of wonderfully ripe acidity. Notes of juicy lemon and lime, crisp apple, with buttercream flowing through the background. Very long finish. Excellent Riesling.",
+    "serving": "7 to 9 °C",
+    "window": "Drink now; Tony Aspler's note on the same wine says it can be held 3 to 4 years",
+    "extra": "It's easy to see why Fielding is recognized for its Riesling. Complex, yet well balanced.",
+    "expert": "Leah Spooner"
+   },
+   "profile": {
+    "body": "light",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 16,
+    "abv": 10.2,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Fresh Thai spring rolls with a dipping sauce",
+     "why": "The winery's pick: salt, herbs and acid are what this Riesling is best with."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Fresh goat cheese on crackers",
+     "why": "The winery's pick: the wine's acidity cuts the creamy tang."
+    },
+    {
+     "kind": "meat",
+     "dish": "Roast chicken with lemon and thyme",
+     "why": "The winery's roast chicken: bright acidity matches the lemon."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Green salad with a light vinaigrette",
+     "why": "The winery's vinaigrette salads: the wine's acidity keeps up with the dressing."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted roasted cashews",
+     "why": "A savoury finish; a sweet dessert would be sweeter than the wine and make it taste thin."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2023-estate-riesling.png"
+  },
+  {
+   "key": "rock-pile-winemakers-red-2024",
+   "vintage": "2024",
+   "name": "Rock Pile Winemaker's Red",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "Cabernet Franc, Merlot, Malbec, Cabernet Sauvignon, Petit Verdot",
+    "abv": "14.4%",
+    "rs": "0.5 g/L"
+   },
+   "score": 90,
+   "score_by": "Leah Spooner",
+   "page_expert": "Leah Spooner",
+   "awards": [],
+   "page_note": {
+    "style": "A brand new vintage, not yet released to the public: select low-yielding Niagara lots, fermented and aged in French oak for about 14 months.",
+    "score_line": "90 points",
+    "appearance": "Garnet ruby",
+    "nose": "A moody and intense nose of licorice, black pepper, molasses and red plum.",
+    "palate": "The palate is smooth, well rounded, with soft edges and plush tannins. Purple plum, black raspberry, licorice, black pepper, and oak notes all glide evenly towards a long finish. A bold wine with lots of flavour and a sweet finish.",
+    "serving": "16 to 18 °C",
+    "window": "Enjoy now or cellar for several years (the winery)",
+    "extra": "This wine is big and bold. Very California-styled. For big red wine lovers.",
+    "expert": "Leah Spooner"
+   },
+   "profile": {
+    "body": "full",
+    "acidity": "medium",
+    "tannin": "medium",
+    "sweetness_gl": 0.5,
+    "abv": 14.4,
+    "intensity": "high",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Salumi with green olives",
+     "why": "Leah's salumi: salt softens the plush tannins."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Aged Gouda",
+     "why": "The winery's aged cheeses: a firm, salty cheese for a bold red."
+    },
+    {
+     "kind": "meat",
+     "dish": "Grilled top sirloin steak",
+     "why": "Leah's pick and the winery's grilled steak: a big red for a rich cut."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Mushroom lasagna",
+     "why": "Leah's lasagna, meat-free: earthy mushrooms and a rich sauce match the wine's weight."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Toasted pecans with shaved aged Parmigiano",
+     "why": "A savoury finish; a sweet dessert would make this dry red taste bitter."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2024-winemakers-red.png"
+  },
+  {
+   "key": "syrah-lowrey-2023",
+   "vintage": "2023",
+   "name": "Syrah Lowrey Vineyard",
+   "specs": {
+    "gi": "VQA St. Davids Bench",
+    "varietal": "100% Syrah",
+    "vineyard": "Lowrey Vineyard",
+    "abv": "14.0%",
+    "rs": "0.5 g/L"
+   },
+   "score": 91,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [
+    "Silver Medal, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "Hand-harvested from two Lowrey Vineyard blocks, five weeks on its skins, 16 months in French oak, bottled unfined and unfiltered.",
+    "score_line": "91 points",
+    "appearance": "Ruby.",
+    "nose": "Toasty, spicy blackberry with white pepper.",
+    "palate": "Full-bodied, dry; juicy blackberry and black plum on lively acidity; well-integrated oak.",
+    "serving": "16 to 18 °C",
+    "window": "Hold 1 to 2 years",
+    "extra": "An age-worthy Syrah, per the winery.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "full",
+    "acidity": "high",
+    "tannin": "medium",
+    "sweetness_gl": 0.5,
+    "abv": 14.0,
+    "intensity": "high",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Smoked sausage with grainy mustard",
+     "why": "The winery's smoked meats: smoke echoes the wine's pepper and oak."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Aged cheddar",
+     "why": "Salt and fat soften the wine's structure."
+    },
+    {
+     "kind": "meat",
+     "dish": "BBQ pork spareribs",
+     "why": "Tony's pick and the winery's barbecue: smoke and spice suit a full-bodied Syrah."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Grilled portobello mushrooms with thyme",
+     "why": "The winery's thyme note: earthy and meaty without the meat."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Roasted almonds with sea salt",
+     "why": "A savoury finish; a sweet dessert would make this dry red taste bitter."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2023-syrah.png"
+  },
+  {
+   "key": "gamay-2025",
+   "vintage": "2025",
+   "name": "Gamay",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "Gamay",
+    "vineyard": "Estate",
+    "abv": "12.4%",
+    "rs": "0.5 g/L"
+   },
+   "score": 89,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [],
+   "page_note": {
+    "style": "New release, a small lot of under 300 cases: two hand-picked blocks, cold soaked, aged six months in neutral oak. Light, similar to Pinot Noir in style.",
+    "score_line": "89 points",
+    "appearance": "Ruby with a violet tint.",
+    "nose": "Cherry with a pepper note.",
+    "palate": "Medium-bodied, dry; cherry, lively acidity, unobtrusive tannins, clove on the finish. A chillable red.",
+    "serving": "12 to 14 °C",
+    "window": "Drink now through 2028",
+    "extra": "The winery says to serve it slightly chilled.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "medium",
+    "acidity": "high",
+    "tannin": "low",
+    "sweetness_gl": 0.5,
+    "abv": 12.4,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Charcuterie with cornichons",
+     "why": "The winery's cured meats: salt flatters a fruity, low-tannin red."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Brie on a baguette",
+     "why": "The winery's cheese pick: creamy, mild and cut by the wine's acidity."
+    },
+    {
+     "kind": "meat",
+     "dish": "Roast chicken with herbs",
+     "why": "Tony's roast chicken: a light red for a light meat."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Margherita pizza",
+     "why": "Tony's pizza, the winery's 'perfect pizza wine': the acidity handles the tomato."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted pistachios",
+     "why": "A savoury finish; a sweet dessert would make this light red taste thin."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2025-gamay.png"
+  },
+  {
+   "key": "sparkling-rose-nv",
+   "vintage": "NV",
+   "name": "Traditional Method Sparkling Rosé",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "69% Pinot Noir, 31% Chardonnay",
+    "vineyard": "Estate",
+    "abv": "12.0%",
+    "rs": "6.5 g/L"
+   },
+   "score": 91,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [
+    "Platinum Medal, 2026 National Wine Awards of Canada",
+    "Top Scoring Sparkling Wine, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "Two plots picked early for freshness, hand-picked and whole-cluster pressed, with a second fermentation in bottle and 30 months on the lees.",
+    "score_line": "91 points",
+    "appearance": "Very pale salmon pink.",
+    "nose": "Toasty, raspberry and lemon.",
+    "palate": "Light-bodied, dry; red apple, pomegranate and rhubarb; well balanced and long.",
+    "serving": "6 to 8 °C",
+    "window": "Drink now through 2027",
+    "extra": "Named Fielding's Platinum medal winner at the 2026 Nationals.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "light",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 6.5,
+    "abv": 12.0,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Fresh oysters with lemon",
+     "why": "The winery's oysters: the fine bubbles and acidity are made for them."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Brie with crackers",
+     "why": "The winery's brie: creamy and mild, refreshed by the fine bubbles."
+    },
+    {
+     "kind": "meat",
+     "dish": "Grilled lobster tails with butter",
+     "why": "Tony's lobster: high acidity cuts through the butter."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Roasted asparagus with lemon zest",
+     "why": "A light vegetable that matches the wine's lemon note."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted Marcona almonds with shaved Parmigiano",
+     "why": "A savoury finish; a sweet dessert would make this brut-style wine taste sharp."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/nv-sparkling-rose.png"
+  },
+  {
+   "key": "lot-17-riesling-2025",
+   "vintage": "2025",
+   "name": "Lot 17 Riesling",
+   "specs": {
+    "gi": "VQA Beamsville Bench",
+    "varietal": "100% Riesling",
+    "vineyard": "Lot 17, Estate Vineyard",
+    "abv": "10.1%",
+    "rs": "19 g/L"
+   },
+   "score": 92,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [],
+   "page_note": {
+    "style": "From the 17 rows of the Estate's oldest vines, planted east to west, about 60 cases: aromatic, fruit-forward and held in balance by bracing acidity.",
+    "score_line": "92 points",
+    "appearance": "Pale straw.",
+    "nose": "Lightly floral, wet stone, citrus fruits.",
+    "palate": "Light-bodied, crisply dry, elegant; green pineapple and lime; beautifully balanced, great length, lovely mouthfeel.",
+    "serving": "7 to 9 °C",
+    "window": "Drink now, over the next 5 years",
+    "extra": "Kept separate from the other Riesling at harvest and fermented in stainless steel.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "light",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 19,
+    "abv": 10.1,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Seared scallops with lemon",
+     "why": "Tony's scallops: sweet shellfish and a squeeze of lemon suit the wine's lime and acidity."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Fresh goat cheese",
+     "why": "The winery's goat cheese: tangy and creamy, cut by the acidity."
+    },
+    {
+     "kind": "meat",
+     "dish": "Roast turkey with herbs",
+     "why": "The winery's roast turkey: a light meat for a light white."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Fresh Thai vegetable spring rolls",
+     "why": "The winery's Thai spring rolls, meat-free: salt, herbs and acid."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted roasted cashews",
+     "why": "A savoury finish; a sweet dessert would be sweeter than the wine and make it taste thin."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2025-lot-17-riesling.png"
+  },
+  {
+   "key": "rose-2025",
+   "vintage": "2025",
+   "name": "Rosé",
+   "specs": {
+    "gi": "VQA Niagara Peninsula",
+    "varietal": "78% Gamay, 22% Pinot Noir",
+    "vineyard": "Estate",
+    "abv": "12.0%",
+    "rs": "<3 g/L"
+   },
+   "score": 89,
+   "score_by": "Tony Aspler",
+   "page_expert": "Tony Aspler",
+   "awards": [
+    "Silver Medal, 2026 National Wine Awards of Canada"
+   ],
+   "page_note": {
+    "style": "Grapes picked from plots set aside for rosé, pressed soon after harvest with brief skin contact, fermented cool in stainless steel and bottled early for freshness.",
+    "score_line": "89 points",
+    "appearance": "Salmon pink.",
+    "nose": "Cherry.",
+    "palate": "Light-bodied; raspberry and cherry with a fine spine of acidity.",
+    "serving": "8 to 10 °C",
+    "window": "Drink now",
+    "extra": "The winery calls it a perfect aperitif.",
+    "expert": "Tony Aspler"
+   },
+   "profile": {
+    "body": "light",
+    "acidity": "high",
+    "tannin": "none",
+    "sweetness_gl": 3,
+    "abv": 12.0,
+    "intensity": "medium",
+    "estimated": true
+   },
+   "pairings": [
+    {
+     "kind": "appetizer",
+     "dish": "Charcuterie with cornichons",
+     "why": "Tony's charcuterie: salt and a little fat flatter a dry rosé."
+    },
+    {
+     "kind": "cheese",
+     "dish": "Fresh goat cheese on a baguette",
+     "why": "The winery lists cheese: the acidity keeps it fresh."
+    },
+    {
+     "kind": "meat",
+     "dish": "Grilled salmon",
+     "why": "The winery's grilled salmon: a firm fish for a dry rosé."
+    },
+    {
+     "kind": "vegetarian",
+     "dish": "Grilled vegetable skewers with olive oil",
+     "why": "A light, savoury plate that lets the red-berry fruit lead."
+    },
+    {
+     "kind": "dessert",
+     "dish": "Salted pistachios",
+     "why": "A savoury finish; a sweet dessert would make this dry rosé taste thin."
+    }
+   ],
+   "mwc": "unresolved",
+   "image": "bottle-shots/2025-rose.png"
+  },
+  {
+   "key": "pinot-noir-lowrey-2023",
+   "vintage": "2023",
+   "name": "Pinot Noir Lowrey Vineyard",
+   "mwc": "unresolved"
+  },
+  {
+   "key": "rock-pile-pinot-noir-2024",
+   "vintage": "2024",
+   "name": "Rock Pile Pinot Noir",
+   "mwc": "unresolved"
+  },
+  {
+   "key": "brut-nv",
+   "vintage": "NV",
+   "name": "Traditional Method Sparkling Brut",
+   "mwc": "unresolved"
+  },
+  {
+   "key": "estate-chardonnay-2025",
+   "vintage": "2025",
+   "name": "Estate Bottled Chardonnay",
+   "mwc": "unresolved"
+  },
+  {
+   "key": "sauvignon-blanc-2025",
+   "vintage": "2025",
+   "name": "Sauvignon Blanc",
+   "mwc": "unresolved"
+  }
+ ],
+ "page_slots": [
+  "estate-pinot-grigio-2024",
+  "red-conception-2023",
+  "cabernet-franc-2024",
+  "cabernet-syrah-2023",
+  "estate-riesling-2023",
+  "rock-pile-winemakers-red-2024",
+  "syrah-lowrey-2023",
+  "gamay-2025",
+  "sparkling-rose-nv",
+  "lot-17-riesling-2025",
+  "rose-2025"
+ ],
+ "mwc_catalogue_url": "",
+ "gaps": [],
+ "images": {
+  "hero": "hero-building.jpg",
+  "bottle_shots": "bottle-shots/"
+ }
+}
