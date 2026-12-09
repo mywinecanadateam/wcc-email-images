@@ -183,14 +183,69 @@
     1484
    ],
    "in_lineup": true
+  },
+  {
+   "product": "2024-rock-pile-pinot-noir",
+   "file": "2024-rock-pile-pinot-noir.png",
+   "lineup_key": "rock-pile-pinot-noir-2024",
+   "platform": "website",
+   "source": "fieldingwines.com product page (2024 Rock Pile Pinot Noir)",
+   "label_checked": true,
+   "label_vintage_read": "2024",
+   "sha256": "fee612417b573e91eb1001caa64f0f91abab11314ba97ed941f888fd87288d4b",
+   "pixels": [
+    432,
+    1478
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "nv-sparkling-brut",
+   "file": "nv-sparkling-brut.png",
+   "lineup_key": "brut-nv",
+   "platform": "website",
+   "source": "fieldingwines.com product page (Brut NV)",
+   "label_checked": true,
+   "label_vintage_read": "NV (no year on the label)",
+   "sha256": "a46d64a8dfafe0783524523375146c716a337cd6d1262cdf6fae0d6889455b7b",
+   "pixels": [
+    386,
+    1482
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2025-estate-chardonnay",
+   "file": "2025-estate-chardonnay.png",
+   "lineup_key": "estate-chardonnay-2025",
+   "platform": "website",
+   "source": "fieldingwines.com product page (2025 Estate Bottled Chardonnay)",
+   "label_checked": true,
+   "label_vintage_read": "2025",
+   "sha256": "9bf9c684dfd069b3f1c4e81513f10a60be830e6df4c725fe8c5bb380975bab9a",
+   "pixels": [
+    294,
+    1134
+   ],
+   "in_lineup": true
+  },
+  {
+   "product": "2025-sauvignon-blanc",
+   "file": "2025-sauvignon-blanc.png",
+   "lineup_key": "sauvignon-blanc-2025",
+   "platform": "website",
+   "source": "fieldingwines.com 2019 Sauvignon Blanc page; label year EDITED 2019 to 2025 on 2026-12-09 (team decision). prepare_cutouts flags a white halo: clear glass, checked on grey",
+   "label_checked": true,
+   "label_vintage_read": "2025",
+   "sha256": "04da4a51f5023171e345cd66a6618be0b461ac34237ca9c27f8e85f538b4b4ee",
+   "pixels": [
+    264,
+    1108
+   ],
+   "in_lineup": true
   }
  ],
- "missing": [
-  "2024 Rock Pile Pinot Noir",
-  "NV Traditional Method Sparkling Brut",
-  "Estate Bottled Chardonnay",
-  "2025 Sauvignon Blanc: no cutouts yet (no page slot); website photos exist, SB is a retouched 2019 photo"
- ],
+ "missing": [],
  "cutouts": {
   "reviewed": true,
   "reviewed_on": "2026-12-09",

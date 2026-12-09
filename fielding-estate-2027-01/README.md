@@ -16,3 +16,6 @@ The labels in those photos showed older vintages (2022 Riesling, 2023 Winemaker'
 
 ## 2026-12-09 (later): real 2024 Winemaker's Red photo
 Fielding's Drive Winery Pictures folder holds a real studio photo of the 2024 Rock Pile Winemaker's Red (`09302026 Fielding 0017.png`, transparent, label reads 2024). It replaces the retouched spec-sheet photo in `bottle-shots/`; the old file is `bottle-shots-raw/2024-winemakers-red-retouched-from-spec-sheet.png`. `tasting-room-toast.jpg` (from `01102024 fielding 0077.jpg`) is a tasting-room photo from the same folder.
+
+## 2026-12-09 (cards): four more cutouts
+`2024-rock-pile-pinot-noir`, `nv-sparkling-brut`, `2025-estate-chardonnay` (website photos, enlarged 2x) and `2025-sauvignon-blanc` (the 2019 photo with the label year edited to 2025, outline traced by hand because clear glass blends with the white backdrop). Every lineup wine now has a bottle.
