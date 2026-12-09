@@ -10,6 +10,6 @@ The labels in those photos showed older vintages (2022 Riesling, 2023 Winemaker'
 - 2025 Lot 17 Riesling: photo of the 2019 bottle, label year edited 2019 to 2025 (team decision, 2026-12-09). Original and retouched files are in `bottle-shots-raw/`.
 - 2025 Sauvignon Blanc: same method (2019 photo, year edited to 2025), retouched JPG in `bottle-shots-raw/`; no cutout yet because it has no slot on the page.
 - 2025 Rose: `prepare_cutouts.py` flags a white halo; it is the bottle's real white capsule, checked on grey, not backdrop.
-- Website photo of the 2023 Pinot Noir (Lowrey) shows a 2022 label; not used yet (no slot).
+- 2023 Pinot Noir (Lowrey): the website photo shows a 2022 label, so the year was edited 2022 to 2023 (team decision, 2026-12-09), same method as the others. Original and retouched JPGs are in `bottle-shots-raw/`.
 - `bottle-shots/email/*` and `pack-groups/` are older and were not rebuilt.
 - `hero-building.jpg`: the winery building, 2000x1125, cropped from the photo the team supplied.
