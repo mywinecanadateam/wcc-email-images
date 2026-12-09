@@ -83,16 +83,16 @@
    "file": "2024-winemakers-red.png",
    "lineup_key": "rock-pile-winemakers-red-2024",
    "platform": "website",
-   "source": "Fielding spec sheet photo, label year edited 2023 to 2024 earlier (see README)",
+   "source": "Real studio photo from Fielding's Drive Winery Pictures folder ('09302026 Fielding 0017.png', Drive id 1PsY581O_lkPK38ksi2dgq6W8t8sVWKQx), label reads 2024; NOT retouched",
    "label_checked": true,
    "label_vintage_read": "2024",
-   "sha256": "9915eb6d52a5e2785b24912cc3484231a6f22ac2acb6736c2ef1003944ebdd77",
+   "sha256": "943db70ddba62b92a28a33f0c05d862c21fe36a869a77ca603f147ddb1d072b1",
    "pixels": [
-    403,
-    1573
+    352,
+    1488
    ],
    "in_lineup": true,
-   "drive_file_id": "18zNP7WsBeTpYdXlOXksdLiWZ_c8AxgEb"
+   "drive_file_id": "1PsY581O_lkPK38ksi2dgq6W8t8sVWKQx"
   },
   {
    "product": "2023-syrah",

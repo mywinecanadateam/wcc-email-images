@@ -13,3 +13,6 @@ The labels in those photos showed older vintages (2022 Riesling, 2023 Winemaker'
 - 2023 Pinot Noir (Lowrey): the website photo shows a 2022 label, so the year was edited 2022 to 2023 (team decision, 2026-12-09), same method as the others. Original and retouched JPGs are in `bottle-shots-raw/`.
 - `bottle-shots/email/*` and `pack-groups/` are older and were not rebuilt.
 - `hero-building.jpg`: the winery building, 2000x1125, cropped from the photo the team supplied.
+
+## 2026-12-09 (later): real 2024 Winemaker's Red photo
+Fielding's Drive Winery Pictures folder holds a real studio photo of the 2024 Rock Pile Winemaker's Red (`09302026 Fielding 0017.png`, transparent, label reads 2024). It replaces the retouched spec-sheet photo in `bottle-shots/`; the old file is `bottle-shots-raw/2024-winemakers-red-retouched-from-spec-sheet.png`. `tasting-room-toast.jpg` (from `01102024 fielding 0077.jpg`) is a tasting-room photo from the same folder.
