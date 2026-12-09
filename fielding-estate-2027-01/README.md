@@ -3,3 +3,13 @@
 Bottle photos come from Fielding's own spec sheets (Drive folder "Fielding spec sheets", 2026-11-12), not from a photo shoot.
 The labels in those photos showed older vintages (2022 Riesling, 2023 Winemaker's Red, 2023 Cabernet Franc), so the last digit of the vintage was retouched to match the lineup (2023 Riesling, 2024 Winemaker's Red, 2024 Cabernet Franc). `bottle-shots-raw/` holds the unretouched files. Replace them if Fielding sends current-vintage photos.
 `pack-groups/email/3-bottle-mixed.png` is the Members 3-Bottle Mixed bundle used in the December Wine Education Readers email.
+
+## 2026-12-09 update: website photos for the winery page
+11 bottle cutouts in `bottle-shots/` now cover the page's slots. Sources: the product pages on fieldingwines.com (800x878 px, bottle about 560 to 760 px tall, enlarged 2x with Lanczos to reach the cutout standard), except 2024 Cabernet Franc and 2024 Winemaker's Red, which stay as the spec-sheet photos above (higher resolution).
+- 2023 Estate Bottled Riesling and 2024 Estate Pinot Grigio: real labels of the right vintage (both sold out on the site). The Riesling replaces the earlier retouched 2022 photo; `bottle-shots-raw/2023-estate-riesling.png` is still that old file.
+- 2025 Lot 17 Riesling: photo of the 2019 bottle, label year edited 2019 to 2025 (team decision, 2026-12-09). Original and retouched files are in `bottle-shots-raw/`.
+- 2025 Sauvignon Blanc: same method (2019 photo, year edited to 2025), retouched JPG in `bottle-shots-raw/`; no cutout yet because it has no slot on the page.
+- 2025 Rose: `prepare_cutouts.py` flags a white halo; it is the bottle's real white capsule, checked on grey, not backdrop.
+- Website photo of the 2023 Pinot Noir (Lowrey) shows a 2022 label; not used yet (no slot).
+- `bottle-shots/email/*` and `pack-groups/` are older and were not rebuilt.
+- `hero-building.jpg`: the winery building, 2000x1125, cropped from the photo the team supplied.
