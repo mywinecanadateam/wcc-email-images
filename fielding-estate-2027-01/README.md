@@ -27,3 +27,6 @@ Fielding's Drive Winery Pictures folder holds a real studio photo of the 2024 Ro
 
 ## 2026-12-18: Syrah colour fix
 The 2023 Syrah (Lowrey Vineyard) cutout had a blue-grey cast: grey label and blue-black glass next to the cream labels and warm dark glass of the other bottles. Colour-corrected: white balance set on the blank label (now warm off-white) and the glass shadows pulled to a warm dark. Same outline and pixels otherwise. Original: `bottle-shots-raw/2023-syrah-original-blue-cast.png`.
+
+## 2026-12-18: Riesling 2023, silver sticker removed
+The 2023 Estate Bottled Riesling photo carried a physical "Silver, National Wine Awards of Canada" sticker (the 2025 medal), next to the card's printed Gold 2026. The sticker was removed from the cutout (area rebuilt from the mirrored left edge of the bottle) so the card shows only the current Gold. Original: `bottle-shots-raw/2023-estate-riesling-original-silver-sticker.png`.
