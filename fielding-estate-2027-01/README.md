@@ -24,3 +24,6 @@ Fielding's Drive Winery Pictures folder holds a real studio photo of the 2024 Ro
 - `2024-rock-pile-pinot-gris`: team photo, real 2024 label, cut out as is.
 - `2025-rock-pile-chardonnay`: cut out of the team's Rock Pile lineup photo (`bottle-shots-raw/rock-pile-lineup-photo-2024-labels.jpg`). The label read 2024; the year was retouched to 2025 (team decision, 2026-12-18). The label confirms the appellation, VQA Lincoln Lakeshore. Replace when Heidi sends the real 2025 photo.
 - `2024-malbec`: team photo of the 2022 label (Glenlake Vineyard, VQA Niagara Lakeshore); the year was retouched 2022 to 2024 (team decision, 2026-12-18). Original: `bottle-shots-raw/2024-malbec-original-2022-label.png`. Replace when Heidi sends the real 2024 photo.
+
+## 2026-12-18: Syrah colour fix
+The 2023 Syrah (Lowrey Vineyard) cutout had a blue-grey cast: grey label and blue-black glass next to the cream labels and warm dark glass of the other bottles. Colour-corrected: white balance set on the blank label (now warm off-white) and the glass shadows pulled to a warm dark. Same outline and pixels otherwise. Original: `bottle-shots-raw/2023-syrah-original-blue-cast.png`.
