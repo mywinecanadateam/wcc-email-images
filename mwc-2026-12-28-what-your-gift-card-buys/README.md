@@ -14,3 +14,4 @@ My Wine Canada, The Edit, send 2026-12-28 ("Got a gift card?").
 - `hero/gift-card-amounts-hero-1200.jpg`: 20 Bees pair plus the three trios on white. Real bottles only.
 - `hero/gift-card-amounts-hero-life-1200.jpg`: the same 11 real bottles on a Higgsfield winter-table scene (job b7d3a981, no bottles generated; raw in `raw/2027-01-amounts/scene/`).
 - `hero/gift-card-malivoire-winter-table-1200.jpg` (used): three real Malivoire bottles on the Higgsfield winter-table scene, scaled to the wine glasses. The 11-bottle lifestyle version was rejected.
+- 2026-12-28 v3: one section per card amount. `email/malivoire-100.png`, `creekside-150.png`, `moraine-200.png`; hero `hero/gift-card-malivoire-100-winter-table-1200.jpg` (Estate Chardonnay, Courtney Gamay, Rosé Moira on the winter table).
