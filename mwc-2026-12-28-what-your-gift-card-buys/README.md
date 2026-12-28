@@ -6,3 +6,9 @@ My Wine Canada, The Edit, send 2026-12-28 ("Got a gift card?").
 - `pack-groups/`: each pack photo run through `scripts/pack_group.py` (one group per pack, transparent).
 - `email/`: the pack groups flattened onto the email card colour #FAF5F8 (the card they sit on), so no client shows the matte.
 - `hero/`: the three pack groups side by side on white, 1200x620. Real bottles only, no generated scene.
+
+## 2027-01-12 rebuild: one pick per gift card amount
+
+- `raw/2027-01-amounts/`: Shopify photos of the nine single bottles, downloaded 2026-12-28.
+- `email/malivoire-trio.png`, `creekside-trio.png`, `moraine-reserve-trio.png`: three bottles from one winery each, cut out (row-span alpha) and set on #FAF5F8.
+- `hero/gift-card-amounts-hero-1200.jpg`: 20 Bees pair plus the three trios on white. Real bottles only.
