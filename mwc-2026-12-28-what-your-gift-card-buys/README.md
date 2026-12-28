@@ -13,3 +13,4 @@ My Wine Canada, The Edit, send 2026-12-28 ("Got a gift card?").
 - `email/malivoire-trio.png`, `creekside-trio.png`, `moraine-reserve-trio.png`: three bottles from one winery each, cut out (row-span alpha) and set on #FAF5F8.
 - `hero/gift-card-amounts-hero-1200.jpg`: 20 Bees pair plus the three trios on white. Real bottles only.
 - `hero/gift-card-amounts-hero-life-1200.jpg`: the same 11 real bottles on a Higgsfield winter-table scene (job b7d3a981, no bottles generated; raw in `raw/2027-01-amounts/scene/`).
+- `hero/gift-card-malivoire-winter-table-1200.jpg` (used): three real Malivoire bottles on the Higgsfield winter-table scene, scaled to the wine glasses. The 11-bottle lifestyle version was rejected.
