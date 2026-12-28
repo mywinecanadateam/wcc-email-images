@@ -16,3 +16,4 @@ My Wine Canada, The Edit, send 2026-12-28 ("Got a gift card?").
 - `hero/gift-card-malivoire-winter-table-1200.jpg` (used): three real Malivoire bottles on the Higgsfield winter-table scene, scaled to the wine glasses. The 11-bottle lifestyle version was rejected.
 - 2026-12-28 v3: one section per card amount. `email/malivoire-100.png`, `creekside-150.png`, `moraine-200.png`; hero `hero/gift-card-malivoire-100-winter-table-1200.jpg` (Estate Chardonnay, Courtney Gamay, Rosé Moira on the winter table).
 - 2026-12-28 v4: `email/creekside-150-four.png` (4 bottles) and `email/moraine-200-six.png` (6 bottles).
+- 2026-12-28 v6: `email/moraine-basket-200.png`, Moraine 6-pack Basket product photo on the card colour.
