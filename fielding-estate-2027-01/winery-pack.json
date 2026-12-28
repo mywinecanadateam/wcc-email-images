@@ -1,6 +1,6 @@
 {
  "winery": "Fielding Estate Winery",
- "slug": "fielding-estate",
+ "slug": "fielding-estate-2027-01",
  "month": {
   "name": "Fielding Estate",
   "display": "January 2027",
@@ -814,7 +814,8 @@
    "key": "pinot-noir-lowrey-2023",
    "vintage": "2023",
    "name": "Pinot Noir Lowrey Vineyard",
-   "mwc": "unresolved"
+   "mwc": "unresolved",
+   "image": "bottle-shots/2023-pinot-noir.png"
   },
   {
    "key": "rock-pile-pinot-noir-2024",
@@ -856,7 +857,8 @@
      "dish": "Toasted hazelnuts",
      "why": "A savoury finish; a sweet dessert would make this dry red taste thin."
     }
-   ]
+   ],
+   "image": "bottle-shots/2024-rock-pile-pinot-noir.png"
   },
   {
    "key": "brut-nv",
@@ -898,7 +900,8 @@
      "dish": "Salted Marcona almonds",
      "why": "A savoury finish; a sweet dessert would make a brut taste sharp."
     }
-   ]
+   ],
+   "image": "bottle-shots/nv-sparkling-brut.png"
   },
   {
    "key": "estate-chardonnay-2025",
@@ -940,7 +943,8 @@
      "dish": "Roasted salted almonds",
      "why": "A savoury finish; a sweet dessert would make this dry white taste thin."
     }
-   ]
+   ],
+   "image": "bottle-shots/2025-estate-chardonnay.png"
   },
   {
    "key": "sauvignon-blanc-2025",
@@ -982,7 +986,8 @@
      "dish": "Salted pistachios",
      "why": "A savoury finish; a sweet dessert would make this dry white taste thin."
     }
-   ]
+   ],
+   "image": "bottle-shots/2025-sauvignon-blanc.png"
   }
  ],
  "page_slots": [
