@@ -90,7 +90,8 @@
     "varietal": "100% Pinot Grigio",
     "vineyard": "Estate Vineyard",
     "abv": "12.4%",
-    "rs": "<2 g/L"
+    "rs": "<2 g/L",
+    "aging": "part barrel-fermented, aged three months on its lees"
    },
    "score": 89,
    "score_by": "Tony Aspler",
@@ -105,7 +106,8 @@
     "serving": "8 to 10 °C",
     "window": "Drink now",
     "extra": "Two plots from the same Lincoln Lakeshore vineyard: the oldest vines were partly fermented in older French oak, the younger vines in stainless steel, then blended.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "A rich yet fresh Lincoln Lakeshore Pinot Grigio with citrus, green apple and quince, part barrel-fermented for texture and aged three months on its lees, finishing with lively acidity."
    },
    "profile": {
     "body": "medium",
@@ -144,7 +146,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2024-estate-pinot-grigio.png"
+   "image": "bottle-shots/2024-estate-pinot-grigio.png",
+   "expert_notes": "A rich yet fresh Lincoln Lakeshore Pinot Grigio with citrus, green apple and quince, part barrel-fermented for texture and aged three months on its lees, finishing with lively acidity.",
+   "appellation": "Lincoln Lakeshore VQA"
   },
   {
    "key": "red-conception-2023",
@@ -161,7 +165,13 @@
    "score_by": "Leah Spooner",
    "page_expert": "Leah Spooner",
    "awards": [
-    "Gold Medal, 2026 National Wine Awards of Canada"
+    {
+     "award": "Gold",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "A blend built for approachability: each variety vinified separately, aged just under a year in seasoned and new French oak, then blended barrel by barrel.",
@@ -172,7 +182,8 @@
     "serving": "16 to 18 °C",
     "window": "Enjoy now; Tony Aspler's note on the same wine says it also rewards 1 to 2 years in the cellar",
     "extra": "An interesting blend of 39% Syrah, 23% Merlot, 16% Cabernet Franc, 11% Blaufränkisch and 11% Malbec.",
-    "expert": "Leah Spooner"
+    "expert": "Leah Spooner",
+    "card_description": "A medium to full-bodied Niagara blend of five grapes, with ripe blackberry, raspberry, warm spice and dark chocolate, a smoky edge and soft, round tannins that make it easy to enjoy."
    },
    "profile": {
     "body": "medium",
@@ -211,7 +222,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2023-red-conception.png"
+   "image": "bottle-shots/2023-red-conception.png",
+   "expert_notes": "A medium to full-bodied Niagara blend of five grapes, with ripe blackberry, raspberry, warm spice and dark chocolate, a smoky edge and soft, round tannins that make it easy to enjoy.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "cabernet-franc-2024",
@@ -224,10 +237,16 @@
     "rs": "0.5 g/L"
    },
    "score": 90,
-   "score_by": "Leah Spooner and Tony Aspler (tie)",
+   "score_by": "Leah Spooner",
    "page_expert": "Leah Spooner",
    "awards": [
-    "Silver Medal, 2026 National Wine Awards of Canada"
+    {
+     "award": "Silver",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "Late-harvested fruit from three Niagara vineyards, 12 months in French oak, bottled without fining or filtration.",
@@ -238,7 +257,8 @@
     "serving": "16 to 18 °C",
     "window": "Enjoy now; Tony Aspler's note on the same wine says to hold 1 to 2 years",
     "extra": "Juicy and easy-drinking!",
-    "expert": "Leah Spooner"
+    "expert": "Leah Spooner",
+    "card_description": "A juicy, medium to full-bodied Niagara Cabernet Franc with blackberry, black cherry and licorice, mouthwatering acidity and ripe tannins, from three vineyards and 12 months in French oak."
    },
    "profile": {
     "body": "medium",
@@ -277,7 +297,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2024-cabernet-franc.png"
+   "image": "bottle-shots/2024-cabernet-franc.png",
+   "expert_notes": "A juicy, medium to full-bodied Niagara Cabernet Franc with blackberry, black cherry and licorice, mouthwatering acidity and ripe tannins, from three vineyards and 12 months in French oak.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "cabernet-syrah-2023",
@@ -293,8 +315,20 @@
    "score_by": "Tony Aspler",
    "page_expert": "Tony Aspler",
    "awards": [
-    "Double Gold and Lieutenant Governor's Award, 2026 Ontario Wine Awards",
-    "Gold Medal, 2026 National Wine Awards of Canada"
+    {
+     "award": "Gold",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    },
+    {
+     "award": "Double Gold and Lieutenant Governor's Award",
+     "body": "Ontario Wine Awards",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "The house blend: about 14 months in new and older French oak, the final blend chosen after blind tastings. Built to age, yet open in its youth.",
@@ -305,7 +339,8 @@
     "serving": "16 to 18 °C",
     "window": "Open now or cellar 1 to 2 years",
     "extra": "The winery recommends decanting.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "A full-bodied Niagara blend of Cabernet Franc and Syrah with peppery blackberry, smoke and mocha, firmly structured and aged about 14 months in French oak, built to age yet open now."
    },
    "profile": {
     "body": "full",
@@ -344,7 +379,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2023-cabernet-syrah.png"
+   "image": "bottle-shots/2023-cabernet-syrah.png",
+   "expert_notes": "A full-bodied Niagara blend of Cabernet Franc and Syrah with peppery blackberry, smoke and mocha, firmly structured and aged about 14 months in French oak, built to age yet open now.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "estate-riesling-2023",
@@ -361,7 +398,13 @@
    "score_by": "Leah Spooner",
    "page_expert": "Leah Spooner",
    "awards": [
-    "Gold Medal, 2026 National Wine Awards of Canada"
+    {
+     "award": "Gold",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "Slightly off-dry and very well balanced: three separate Estate plantings on the Beamsville Bench, fermented cool in stainless steel and stopped at the desired balance.",
@@ -372,7 +415,8 @@
     "serving": "7 to 9 °C",
     "window": "Drink now; Tony Aspler's note on the same wine says it can be held 3 to 4 years",
     "extra": "It's easy to see why Fielding is recognized for its Riesling. Complex, yet well balanced.",
-    "expert": "Leah Spooner"
+    "expert": "Leah Spooner",
+    "card_description": "A slightly off-dry Beamsville Bench Riesling with apricot, peach and lemon zest, a rich mouthfeel and bright acidity, finishing crisp and refreshing."
    },
    "profile": {
     "body": "light",
@@ -411,7 +455,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2023-estate-riesling.png"
+   "image": "bottle-shots/2023-estate-riesling.png",
+   "expert_notes": "A slightly off-dry Beamsville Bench Riesling with apricot, peach and lemon zest, a rich mouthfeel and bright acidity, finishing crisp and refreshing.",
+   "appellation": "Beamsville Bench VQA"
   },
   {
    "key": "rock-pile-winemakers-red-2024",
@@ -436,7 +482,8 @@
     "serving": "16 to 18 °C",
     "window": "Enjoy now or cellar for several years (the winery)",
     "extra": "This wine is big and bold. Very California-styled. For big red wine lovers.",
-    "expert": "Leah Spooner"
+    "expert": "Leah Spooner",
+    "card_description": "A rich, structured Niagara blend of Cabernet Franc, Merlot, Malbec, Cabernet Sauvignon and Petit Verdot, with plush tannins, dark plum and black pepper, aged about 14 months in French oak."
    },
    "profile": {
     "body": "full",
@@ -475,7 +522,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2024-winemakers-red.png"
+   "image": "bottle-shots/2024-winemakers-red.png",
+   "expert_notes": "A rich, structured Niagara blend of Cabernet Franc, Merlot, Malbec, Cabernet Sauvignon and Petit Verdot, with plush tannins, dark plum and black pepper, aged about 14 months in French oak.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "syrah-lowrey-2023",
@@ -492,7 +541,13 @@
    "score_by": "Tony Aspler",
    "page_expert": "Tony Aspler",
    "awards": [
-    "Silver Medal, 2026 National Wine Awards of Canada"
+    {
+     "award": "Silver",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "Hand-harvested from two Lowrey Vineyard blocks, five weeks on its skins, 16 months in French oak, bottled unfined and unfiltered.",
@@ -503,7 +558,8 @@
     "serving": "16 to 18 °C",
     "window": "Hold 1 to 2 years",
     "extra": "An age-worthy Syrah, per the winery.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "A full-bodied St. Davids Bench Syrah with blackberry, cassis, black pepper and smoke, richly textured and aged 16 months in French oak, then bottled unfined and unfiltered."
    },
    "profile": {
     "body": "full",
@@ -542,7 +598,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2023-syrah.png"
+   "image": "bottle-shots/2023-syrah.png",
+   "expert_notes": "A full-bodied St. Davids Bench Syrah with blackberry, cassis, black pepper and smoke, richly textured and aged 16 months in French oak, then bottled unfined and unfiltered.",
+   "appellation": "St. Davids Bench VQA"
   },
   {
    "key": "gamay-2025",
@@ -568,7 +626,8 @@
     "serving": "12 to 14 °C",
     "window": "Drink now through 2028",
     "extra": "The winery says to serve it slightly chilled.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "A light, fresh Niagara Gamay with cherry, raspberry and plum, a touch of pepper and clove, lively acidity and soft tannins; a small lot of under 300 cases, best lightly chilled."
    },
    "profile": {
     "body": "medium",
@@ -607,7 +666,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2025-gamay.png"
+   "image": "bottle-shots/2025-gamay.png",
+   "expert_notes": "A light, fresh Niagara Gamay with cherry, raspberry and plum, a touch of pepper and clove, lively acidity and soft tannins; a small lot of under 300 cases, best lightly chilled.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "sparkling-rose-nv",
@@ -624,8 +685,13 @@
    "score_by": "Tony Aspler",
    "page_expert": "Tony Aspler",
    "awards": [
-    "Platinum Medal, 2026 National Wine Awards of Canada",
-    "Top Scoring Sparkling Wine, 2026 National Wine Awards of Canada"
+    {
+     "award": "Platinum",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "Two plots picked early for freshness, hand-picked and whole-cluster pressed, with a second fermentation in bottle and 30 months on the lees.",
@@ -636,7 +702,8 @@
     "serving": "6 to 8 °C",
     "window": "Drink now through 2027",
     "extra": "One of the two Platinum medals awarded at the 2026 National Wine Awards of Canada.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "An elegant traditional-method rosé of Pinot Noir and Chardonnay, with strawberry, tart cherry, red apple and toasty notes, 30 months on the lees and a fine, lively mousse."
    },
    "profile": {
     "body": "light",
@@ -675,7 +742,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/nv-sparkling-rose.png"
+   "image": "bottle-shots/nv-sparkling-rose.png",
+   "expert_notes": "An elegant traditional-method rosé of Pinot Noir and Chardonnay, with strawberry, tart cherry, red apple and toasty notes, 30 months on the lees and a fine, lively mousse.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "lot-17-riesling-2025",
@@ -701,7 +770,8 @@
     "serving": "7 to 9 °C",
     "window": "Drink now, over the next 5 years",
     "extra": "Kept separate from the other Riesling at harvest and fermented in stainless steel.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "An aromatic Beamsville Bench Riesling from the Estate's 17 oldest rows, with peach, green apple, lime and wet stone, bracing acidity and a touch of sweetness. About 60 cases were made."
    },
    "profile": {
     "body": "light",
@@ -740,7 +810,9 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2025-lot-17-riesling.png"
+   "image": "bottle-shots/2025-lot-17-riesling.png",
+   "expert_notes": "An aromatic Beamsville Bench Riesling from the Estate's 17 oldest rows, with peach, green apple, lime and wet stone, bracing acidity and a touch of sweetness. About 60 cases were made.",
+   "appellation": "Beamsville Bench VQA"
   },
   {
    "key": "rose-2025",
@@ -757,8 +829,20 @@
    "score_by": "Tony Aspler",
    "page_expert": "Tony Aspler",
    "awards": [
-    "Silver Medal, 2026 National Wine Awards of Canada",
-    "Silver Medal, 2026 Ontario Wine Awards"
+    {
+     "award": "Silver",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    },
+    {
+     "award": "Silver",
+     "body": "Ontario Wine Awards",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
    ],
    "page_note": {
     "style": "Grapes picked from plots set aside for rosé, pressed soon after harvest with brief skin contact, fermented cool in stainless steel and bottled early for freshness.",
@@ -769,7 +853,8 @@
     "serving": "8 to 10 °C",
     "window": "Drink now",
     "extra": "The winery calls it a perfect aperitif.",
-    "expert": "Tony Aspler"
+    "expert": "Tony Aspler",
+    "card_description": "A dry, crisp Niagara Rosé of Gamay and Pinot Noir with raspberry, strawberry and citrus, pale salmon in colour with lively acidity and a clean, refreshing finish."
    },
    "profile": {
     "body": "light",
@@ -808,14 +893,33 @@
     }
    ],
    "mwc": "unresolved",
-   "image": "bottle-shots/2025-rose.png"
+   "image": "bottle-shots/2025-rose.png",
+   "expert_notes": "A dry, crisp Niagara Rosé of Gamay and Pinot Noir with raspberry, strawberry and citrus, pale salmon in colour with lively acidity and a clean, refreshing finish.",
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "pinot-noir-lowrey-2023",
    "vintage": "2023",
    "name": "Pinot Noir Lowrey Vineyard",
    "mwc": "unresolved",
-   "image": "bottle-shots/2023-pinot-noir.png"
+   "image": "bottle-shots/2023-pinot-noir.png",
+   "score": 90,
+   "score_by": "Tony Aspler",
+   "awards": [
+    {
+     "award": "Silver",
+     "body": "Ontario Wine Awards",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
+   ],
+   "expert_notes": "A medium-bodied, savoury St. Davids Bench Pinot Noir from the Lowrey Vineyard, with black cherry and oak spice, firmly structured with ripe tannins; less than 200 cases were made.",
+   "page_note": {
+    "style": "A medium-bodied, savoury St. Davids Bench Pinot Noir from the Lowrey Vineyard, with black cherry and oak spice, firmly structured with ripe tannins; less than 200 cases were made.",
+    "card_description": "A medium-bodied, savoury St. Davids Bench Pinot Noir from the Lowrey Vineyard, with black cherry and oak spice, firmly structured with ripe tannins; less than 200 cases were made."
+   },
+   "appellation": "St. Davids Bench VQA"
   },
   {
    "key": "rock-pile-pinot-noir-2024",
@@ -858,7 +962,24 @@
      "why": "A savoury finish; a sweet dessert would make this dry red taste thin."
     }
    ],
-   "image": "bottle-shots/2024-rock-pile-pinot-noir.png"
+   "image": "bottle-shots/2024-rock-pile-pinot-noir.png",
+   "score": 90,
+   "score_by": "Tony Aspler",
+   "awards": [
+    {
+     "award": "Gold",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
+   ],
+   "expert_notes": "A medium-bodied Lincoln Lakeshore Pinot Noir with black cherry, pomegranate and violets, savoury and firmly structured, with well-integrated oak and ripe tannins. Only 200 cases were made.",
+   "page_note": {
+    "style": "A medium-bodied Lincoln Lakeshore Pinot Noir with black cherry, pomegranate and violets, savoury and firmly structured, with well-integrated oak and ripe tannins. Only 200 cases were made.",
+    "card_description": "A medium-bodied Lincoln Lakeshore Pinot Noir with black cherry, pomegranate and violets, savoury and firmly structured, with well-integrated oak and ripe tannins. Only 200 cases were made."
+   },
+   "appellation": "Lincoln Lakeshore VQA"
   },
   {
    "key": "brut-nv",
@@ -901,7 +1022,31 @@
      "why": "A savoury finish; a sweet dessert would make a brut taste sharp."
     }
    ],
-   "image": "bottle-shots/nv-sparkling-brut.png"
+   "image": "bottle-shots/nv-sparkling-brut.png",
+   "score": 90,
+   "score_by": "Tony Aspler",
+   "awards": [
+    {
+     "award": "Gold",
+     "body": "Ontario Wine Awards",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    },
+    {
+     "award": "Silver",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
+   ],
+   "expert_notes": "A crisp, dry traditional-method sparkling of Chardonnay and Pinot Noir with fresh apple, pear and lemon, a toasty note and a touch of bitterness on a clean finish.",
+   "page_note": {
+    "style": "A crisp, dry traditional-method sparkling of Chardonnay and Pinot Noir with fresh apple, pear and lemon, a toasty note and a touch of bitterness on a clean finish.",
+    "card_description": "A crisp, dry traditional-method sparkling of Chardonnay and Pinot Noir with fresh apple, pear and lemon, a toasty note and a touch of bitterness on a clean finish."
+   },
+   "appellation": "Niagara Peninsula VQA"
   },
   {
    "key": "estate-chardonnay-2025",
@@ -944,7 +1089,16 @@
      "why": "A savoury finish; a sweet dessert would make this dry white taste thin."
     }
    ],
-   "image": "bottle-shots/2025-estate-chardonnay.png"
+   "image": "bottle-shots/2025-estate-chardonnay.png",
+   "score": 90,
+   "score_by": "Tony Aspler",
+   "awards": [],
+   "expert_notes": "A medium-bodied, Burgundian-style Beamsville Bench Chardonnay from estate vines, with apple, pineapple and a thread of minerality, well-integrated oak and lively acidity for a long finish.",
+   "page_note": {
+    "style": "A medium-bodied, Burgundian-style Beamsville Bench Chardonnay from estate vines, with apple, pineapple and a thread of minerality, well-integrated oak and lively acidity for a long finish.",
+    "card_description": "A medium-bodied, Burgundian-style Beamsville Bench Chardonnay from estate vines, with apple, pineapple and a thread of minerality, well-integrated oak and lively acidity for a long finish."
+   },
+   "appellation": "Beamsville Bench VQA"
   },
   {
    "key": "sauvignon-blanc-2025",
@@ -987,7 +1141,24 @@
      "why": "A savoury finish; a sweet dessert would make this dry white taste thin."
     }
    ],
-   "image": "bottle-shots/2025-sauvignon-blanc.png"
+   "image": "bottle-shots/2025-sauvignon-blanc.png",
+   "score": 91,
+   "score_by": "Tony Aspler",
+   "awards": [
+    {
+     "award": "Silver",
+     "body": "National Wine Awards of Canada",
+     "year": "2026",
+     "status": "confirmed",
+     "source": "tasting-cards.json (team-confirmed 2026-12-09, medals-verification-2026-12-09.md)"
+    }
+   ],
+   "expert_notes": "A crisp, medium-bodied Niagara Sauvignon Blanc in a white Bordeaux style, with green plum, gooseberry, waxy lanolin notes, zesty acidity and a long finish.",
+   "page_note": {
+    "style": "A crisp, medium-bodied Niagara Sauvignon Blanc in a white Bordeaux style, with green plum, gooseberry, waxy lanolin notes, zesty acidity and a long finish.",
+    "card_description": "A crisp, medium-bodied Niagara Sauvignon Blanc in a white Bordeaux style, with green plum, gooseberry, waxy lanolin notes, zesty acidity and a long finish."
+   },
+   "appellation": "Niagara Peninsula VQA"
   }
  ],
  "page_slots": [
@@ -1035,5 +1206,22 @@
  "images": {
   "hero": "hero-building.jpg",
   "bottle_shots": "bottle-shots/"
- }
+ },
+ "people": {
+  "winemaker": "Richie Roberts",
+  "family": "Ken and Marg Fielding, their son Curtis and his wife Heidi"
+ },
+ "facts": [
+  "Fielding believes small-lot Niagara wines should feel like a warm welcome. Ken and Marg Fielding and their son Curtis and his wife Heidi opened the winery on the Beamsville Bench in 2005, and it was named the #2 winery in Canada at the 2026 National Wine Awards of Canada. Winemaker Richie Roberts, a Niagara native who has made the wines since 2008, is known for his dedication and his sense of humour.",
+  "Fielding Estate was named the #2 winery in Canada at the 2026 National Wine Awards of Canada (Alberto, 2026-11-23, WineAlign Top 25 Wineries).",
+  "Sparkling Rosé was one of two Platinum medals at the 2026 National Wine Awards of Canada and its top-scoring sparkling wine.",
+  "Fielding Estate named the #2 winery in Canada at WineAlign's 2026 National Wine Awards of Canada (Top 25 Wineries in Canada).",
+  "2024 Cabernet Franc won Silver at the 2026 National Wine Awards of Canada.",
+  "2023 Syrah (Lowrey Vineyard) won Silver at the 2026 National Wine Awards of Canada.",
+  "2025 Rosé won Silver at the 2026 Ontario Wine Awards and Silver at the 2026 National Wine Awards of Canada.",
+  "NV Traditional Method Sparkling Brut won Gold at the 2026 Ontario Wine Awards and Silver at the 2026 National Wine Awards of Canada.",
+  "2025 Sauvignon Blanc won Silver at the 2026 National Wine Awards of Canada.",
+  "2023 Pinot Noir (Lowrey Vineyard) won Silver at the 2026 Ontario Wine Awards. The lineup's Silver NWAC 2026 and Silver OWA 2025 are NOT confirmed and are not printed.",
+  "The NEW-RELEASE tab on the 2024 Rock Pile Winemaker's Red is wanted."
+ ]
 }
